@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>犹太教·基督教·回教</title>
+<meta name="theme-color" content="#134e4a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="三教故事">
+<meta name="claude:search" content="一个中英文切换的网页，对照犹太教、基督教、回教的经典故事与人物，配复杂关系图、时间轴、信仰对比、经典、节日、派别、圣地地图和视频。点开任何条目都有弹窗详情。明亮青绿配色，适合手机阅读。">
+<meta name="description" content="犹太教、基督教、回教：故事、人物与关系全图，中英文对照。Judaism, Christianity and Islam compared.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;900&family=Noto+Sans+SC:wght@400;500;700&display=swap">
+<style>
+
+
+:root{color-scheme:light;--bg:#ffffff;--bg2:#f3f4f7;--ink:#161a22;--ink2:#555c68;--line:#dfe2e8;--red:#b8281f;--navy:#134e4a;--gold:#b7791f;--landc:#e7e2d8;--sea:#eaf2f8;--card:#ffffff;--shadow:0 1px 2px rgba(0,0,0,.06),0 4px 14px rgba(0,0,0,.05)}
+:root.dark{color-scheme:dark;--bg:#12151b;--bg2:#1d212a;--ink:#eef0f4;--ink2:#a9b0bc;--line:#333a46;--red:#ef6b60;--navy:#7dd3c8;--gold:#e0a64a;--landc:#3a3f48;--sea:#18202b;--card:#1d1a15;--shadow:none}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;overflow-x:clip;padding-bottom:calc(40px + env(safe-area-inset-bottom))}
+h1,h2,h3,.serif{font-family:"Noto Serif SC","Songti SC","STSong",serif}
+a{color:var(--red)}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+header.top{background:#134e4a;color:#fff;border-bottom:5px solid #d97706}
+header.top .wrap{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;padding-top:calc(18px + env(safe-area-inset-top));padding-bottom:14px}
+header.top h1{margin:0;font-size:clamp(30px,7vw,48px);line-height:1.05;font-weight:900;letter-spacing:.04em}
+header.top p{margin:6px 0 0;font-size:14px;opacity:.9}
+#themeBtn{flex:none;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:999px;padding:8px 14px;min-height:40px;font-size:14px}
+nav.tabs{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.tabs .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-top:6px;padding-bottom:6px}
+nav.tabs .wrap::-webkit-scrollbar{display:none}
+nav.tabs button{flex:none;border:0;background:transparent;padding:10px 14px;min-height:44px;border-radius:10px;font-size:16px;font-weight:500;color:var(--ink2)}
+nav.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+section.view{display:none;padding:20px 0 24px}
+section.view.on{display:block}
+h2{font-size:clamp(26px,5vw,36px);line-height:1.1;margin:8px 0 6px}
+h3{font-size:20px;margin:28px 0 10px}
+.lead{color:var(--ink2);margin:0 0 16px;max-width:70ch}
+.small{font-size:13px;color:var(--ink2)}
+/* 总览 */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--bg2);border-radius:12px;padding:12px}
+.stat b{display:block;font:900 clamp(24px,6vw,38px)/1 "Noto Serif SC",serif;color:var(--red)}
+.stat span{font-size:13px;color:var(--ink2)}
+@media(max-width:600px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ribbon{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0 6px}
+.ribbon button{border:0;color:#fff;border-radius:8px;padding:10px 8px 8px;text-align:left;min-height:62px;display:flex;flex-direction:column;justify-content:space-between;min-width:56px}
+.ribbon b{font:900 19px/1.1 "Noto Serif SC",serif}
+.ribbon i{font-style:normal;font-size:12px;opacity:.9;white-space:nowrap}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--ink2);margin:6px 0 0}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--c);margin-right:5px;vertical-align:-1px}
+.groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.gcard{border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--card);border-top:5px solid var(--c)}
+.gcard h4{margin:0 0 4px;font:700 19px/1.3 "Noto Serif SC",serif}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:6px 12px;min-height:36px;font-size:14px}
+.chip.sel{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+/* 时间轴 */
+.gantt{position:relative;margin:12px 0;border-top:1px solid var(--line)}
+.gantt .tick{position:absolute;left:0;right:0;border-top:1px dashed var(--line);font-size:12px;color:var(--ink2)}
+.gantt .tick span{position:absolute;left:0;top:-9px;background:var(--bg);padding-right:4px}
+.gantt .bar{position:absolute;border:0;border-radius:6px;color:#fff;font-size:13px;line-height:1.2;padding:3px 4px;overflow:hidden;text-align:left;display:block}
+.gantt .bar b{font-weight:700;display:block}
+.gantt .bar.period{background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.18) 0 6px,transparent 6px 12px)}
+.gantt .bar.tiny{font-size:11px;padding:0 3px}
+/* 列表 */
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.tools input,.tools select{font-size:16px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.tools input{flex:1 1 220px}
+.tools select{flex:0 1 auto}
+.count{font-size:13px;color:var(--ink2);margin:4px 0 8px}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:10px}
+.dcard{border:1px solid var(--line);border-left:6px solid var(--c);border-radius:12px;padding:12px 14px;background:var(--card);text-align:left;box-shadow:var(--shadow);display:block;width:100%}
+.dcard h4{margin:0;font:700 20px/1.25 "Noto Serif SC",serif}
+.dcard .yr{font-size:14px;color:var(--ink2)}
+.dcard .meta{font-size:13px;color:var(--ink2);margin-top:6px}
+.ghead{margin:22px 0 8px;font:700 18px/1.3 "Noto Serif SC",serif;display:flex;align-items:center;gap:8px}
+.ghead::before{content:"";width:6px;height:20px;border-radius:3px;background:var(--c)}
+.rlist{display:flex;flex-direction:column;gap:6px}
+.row{display:grid;grid-template-columns:4px minmax(0,1fr) auto;gap:10px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:10px 12px 10px 0;background:var(--card);text-align:left;width:100%;overflow:hidden}
+.row::before{content:"";align-self:stretch;background:var(--c);margin:-10px 0}
+.row .t{font-weight:700}
+.row .s{font-size:13px;color:var(--ink2);display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row .y{font-size:13px;color:var(--ink2);text-align:right;white-space:nowrap}
+.row .y b{display:block;color:var(--ink);font-weight:500}
+.etl{position:relative;padding-left:18px;border-left:2px solid var(--line);margin-left:6px}
+.ev{position:relative;display:block;width:100%;text-align:left;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:10px 12px;margin:0 0 8px}
+.ev::before{content:"";position:absolute;left:-26px;top:16px;width:12px;height:12px;border-radius:50%;background:var(--c);border:2px solid var(--bg)}
+.ev .yr{font:700 15px "Noto Serif SC",serif;color:var(--red)}
+.ev .tt{font-weight:700;margin:2px 0}
+.ev .ds{font-size:14px;color:var(--ink2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tag{display:inline-block;font-size:12px;border-radius:6px;padding:1px 7px;background:var(--bg2);color:var(--ink2);margin-left:6px;vertical-align:1px}
+/* 图表 */
+.chart{border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--card);margin:0 0 14px}
+.chart h3{margin:0 0 4px}
+.bars{display:flex;flex-direction:column;gap:5px;margin-top:10px}
+.brow{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3.6em;gap:8px;align-items:center;font-size:14px;border:0;background:none;padding:2px 0;text-align:left;width:100%}
+.brow .lb{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brow .tr{height:16px;background:var(--bg2);border-radius:4px;overflow:hidden}
+.brow .fl{height:100%;border-radius:4px;background:var(--c)}
+.brow .v{text-align:right;color:var(--ink2);font-size:13px;font-variant-numeric:tabular-nums}
+.cols2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+th{font-weight:700;background:var(--bg2);position:sticky;top:0}
+td.name button{border:0;background:none;padding:0;font-weight:700;color:var(--red);text-align:left;min-height:28px}
+.scroll{overflow-x:auto}
+.chiprow{display:flex;gap:6px;padding:4px 0 10px}
+.chiprow .chip{flex:none}
+.mapbox{position:relative;border:1px solid var(--line);border-radius:14px;background:#f4f8fb;overflow:hidden}
+:root.dark .mapbox{background:#1b2228}
+.mapel{width:100%;height:min(82vw,560px)}
+.mapel.mini{height:min(70vw,300px)}
+.maploading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--ink2);font-size:14px;pointer-events:none}
+.maploading.off{display:none}
+.minfo{border:1px solid var(--line);border-left:6px solid var(--c);border-radius:12px;padding:12px 14px;margin:12px 0;background:var(--card)}
+.minfo h4{margin:0 0 4px;font:700 20px "Noto Serif SC",serif}
+.pl{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.pl span{background:var(--bg2);border-radius:8px;padding:4px 10px;font-size:14px}
+.pl span b{color:var(--red);font-weight:700}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:8px}
+.pcard{border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;background:var(--card);padding:10px 12px;text-align:left;width:100%}
+.pcard .pn{font:700 17px "Noto Serif SC",serif}
+.pcard .pr{font-size:13px;color:var(--ink2)}
+.pcard .pd{font-size:14px;margin-top:4px}
+.wrow{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:10px;border-bottom:1px solid var(--line);padding:10px 0}
+.wrow .cn{border:0;border-left:5px solid var(--c);background:var(--bg2);border-radius:8px;padding:8px;text-align:left}
+.wrow .cn b{display:block;font:700 16px "Noto Serif SC",serif}
+.wrow .cn span{font-size:12px;color:var(--ink2)}
+.wrow ul{margin:0;padding-left:1.1em;font-size:14px}
+.wrow li{margin:2px 0}
+.wrow li i{font-style:normal;color:var(--red);font-weight:700;margin-right:4px}
+.sec{margin-top:18px}
+.sec h3{margin:0 0 6px}
+/* 弹窗 */
+#modal{position:fixed;inset:0;z-index:50;display:none;background:rgba(20,16,10,.45);align-items:flex-end;justify-content:center}
+#modal.on{display:flex}
+.sheet{background:var(--bg);width:100%;max-width:760px;max-height:90vh;max-height:90dvh;border-radius:18px 18px 0 0;display:flex;flex-direction:column;box-shadow:0 -6px 30px rgba(0,0,0,.25)}
+@media(min-width:800px){#modal{align-items:center}.sheet{border-radius:18px;max-height:86vh}}
+.shead{display:flex;align-items:center;gap:6px;padding:10px 10px 10px 14px;border-bottom:1px solid var(--line);border-top:6px solid var(--c);border-radius:18px 18px 0 0}
+.shead .ttl{flex:1;font:700 17px "Noto Serif SC",serif;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.shead button{border:1px solid var(--line);background:var(--bg2);border-radius:10px;min-width:44px;min-height:44px;font-size:15px;padding:0 10px}
+.sbody{overflow-y:auto;padding:16px 16px calc(24px + env(safe-area-inset-bottom));-webkit-overflow-scrolling:touch}
+.sbody h2{margin:0}
+.sub{color:var(--ink2);margin:4px 0 12px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}
+.facts div{background:var(--bg2);border-radius:10px;padding:8px 10px;font-size:14px}
+.facts div span{display:block;font-size:12px;color:var(--ink2)}
+.facts div.w{grid-column:1/-1}
+.sbody p{margin:10px 0}
+.sbody ul{padding-left:1.2em;margin:8px 0}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:10px;background:var(--ink);color:var(--bg);text-decoration:none;font-size:15px}
+.links a.alt{background:var(--bg2);color:var(--ink);border:1px solid var(--line)}
+.nav2{display:flex;gap:8px;margin-top:14px}
+.nav2 button{flex:1;min-height:44px;border:1px solid var(--line);background:var(--bg2);border-radius:10px;font-size:14px;padding:6px 8px}
+.nav2 button:disabled{opacity:.4}
+.note{font-size:13px;color:var(--ink2);background:var(--bg2);border-radius:10px;padding:10px 12px;margin:12px 0}
+.srcs li{margin:6px 0}
+footer{border-top:1px solid var(--line);margin-top:20px;padding-top:14px;font-size:13px;color:var(--ink2)}
+@media(prefers-reduced-motion:no-preference){.sheet{animation:up .22s ease-out}@keyframes up{from{transform:translateY(30px);opacity:.6}to{transform:none;opacity:1}}}
+@media(max-width:600px){table{font-size:13px}.scroll .name{position:sticky;left:0;background:var(--bg);min-width:5.5em}}
+
+.stats{grid-template-columns:repeat(6,minmax(0,1fr))}
+@media(max-width:800px){.stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.today{border:1px solid var(--line);border-radius:14px;padding:4px 14px 10px;margin:16px 0;background:var(--bg2)}
+.today h3{margin:12px 0 4px}.today .facts div{background:var(--bg)}
+.lnk{border:0;background:none;padding:0;color:var(--red);font-weight:700;min-height:28px;text-align:left}
+.gscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.gantt{min-width:640px}
+.gantt .lh{position:absolute;top:0;font-size:11px;line-height:1.15;color:var(--ink2);text-align:center;font-weight:700}
+.gantt .tick span{left:0}
+.no{display:inline-block;min-width:1.9em;color:var(--ink2);font-weight:500;font-size:13px}
+.pband{position:relative;height:38px;border-radius:8px;background:var(--bg2);overflow:hidden;margin-top:10px}
+.pband button{position:absolute;top:0;bottom:0;border:0;padding:0;border-right:1px solid var(--bg);min-width:2px}
+.paxis{position:relative;height:18px;font-size:12px;color:var(--ink2)}
+.paxis span{position:absolute;transform:translateX(-50%)}.paxis span:first-child{transform:none}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-right:5px;vertical-align:0}
+.cn{background:var(--bg2);border-radius:10px;padding:10px 12px;margin:14px 0 6px;font-size:14px;border-left:4px solid var(--red)}
+.cnh{font-weight:700;margin-bottom:2px}
+.cn a{color:var(--ink);font-weight:500}
+.wl{display:flex;flex-direction:column;gap:4px}
+.wi,.wrow{display:block;text-decoration:none;color:var(--ink);font-size:14px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);text-align:left;width:100%}
+.wi b,.wrow b{font:700 14px "Noto Serif SC",serif;color:var(--red);margin-right:6px}
+.wrow{margin:0 0 6px}
+.wrow.in{border-left:5px solid #134e4a;font-weight:500}
+.tag.rin{background:#134e4a;color:#fff}.tag.r0{background:#b8281f;color:#fff}.tag.r1{background:#0f766e;color:#fff}.tag.r2{background:#b7791f;color:#fff}.tag.r3{background:#1e40af;color:#fff}.tag.r4{background:#6b4c9a;color:#fff}.tag.r5{background:#15803d;color:#fff}.tag.r6{background:#57534e;color:#fff}
+.tag{margin:0 6px 0 0}.ev .tag{margin-left:6px;margin-right:0}
+.mapwrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;align-items:start}
+@media(max-width:820px){.mapwrap{grid-template-columns:minmax(0,1fr)}}
+#mapBox{background:var(--sea);border:1px solid var(--line);border-radius:14px;overflow:hidden;touch-action:pan-y;position:relative}
+svg.map{display:block;width:100%;height:auto;max-height:78vh}
+svg.map .land{stroke:#8a8172;stroke-width:1.2;stroke-linejoin:round}
+:root.dark svg.map .land{stroke:#6d7380}
+.mlab{font:700 22px "Noto Sans SC",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:5px}
+.mmod{font:500 17px "Noto Sans SC",sans-serif;fill:var(--ink2);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.mdot{fill:var(--ink2)}
+.mold{font:700 19px "Noto Serif SC",serif;fill:#b8281f;paint-order:stroke;stroke:var(--bg);stroke-width:5px}
+:root.dark .mold{fill:#ff8a80}
+.mev{font:500 15px "Noto Sans SC",sans-serif;fill:#1d3461;paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+:root.dark .mev{fill:#9db4e6}
+.pin{fill:#b8281f;stroke:#fff;stroke-width:2.5}
+.epin{fill:#1d3461;stroke:#fff;stroke-width:2.5}
+:root.dark .epin{fill:#9db4e6}
+.mpin{cursor:pointer}
+.mtools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.mtools button{min-width:44px;min-height:44px;border:1px solid var(--line);background:var(--bg2);border-radius:10px;font-size:18px}
+.mtools label{display:inline-flex;align-items:center;gap:6px;font-size:14px;min-height:44px}
+.mtools input{width:20px;height:20px}
+.mini{background:var(--sea);border:1px solid var(--line);border-radius:12px;padding:8px;margin:12px 0;text-align:center}
+.mini svg.map{max-height:220px;width:auto;margin:0 auto}
+.en{color:var(--ink2);font-weight:400;font-size:.82em;margin-left:.3em}
+.en.big{display:block;margin:2px 0 4px;font-size:16px;margin-left:0}
+header.top .wrap{flex-wrap:wrap}
+.hbtns{display:flex;gap:8px;align-items:center;flex:none}
+#langs{display:flex;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:2px}
+#langs button{border:0;background:none;color:#fff;border-radius:999px;padding:6px 11px;min-height:36px;font-size:14px}
+#langs button[aria-pressed=true]{background:#fff;color:var(--red);font-weight:700}
+.links button.rd{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:10px;background:var(--red);color:#fff;border:0;font-size:15px}
+.links button.alt.rd{background:var(--bg2);color:var(--ink);border:1px solid var(--line)}
+.links.small2 a,.links.small2 button{min-height:38px;font-size:13px;padding:6px 10px}
+.vid{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:12px 0;background:var(--bg2)}
+.vcap{font-weight:700;margin-bottom:8px}
+.vbox{position:relative;aspect-ratio:16/9;background:#111;border-radius:10px;overflow:hidden;margin-bottom:6px}
+.vbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vplay{position:absolute;inset:0;width:100%;border:0;background:linear-gradient(135deg,#2a1a1d,#5a1220);color:#fff;font-size:17px;font-weight:700}
+.vid a.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:10px;background:var(--red);color:#fff;text-decoration:none}
+.gal{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.gimg{flex:none;border:0;padding:0;background:var(--bg2);border-radius:10px;overflow:hidden;scroll-snap-align:start;width:150px;height:112px}
+.gimg img{width:100%;height:100%;object-fit:cover;display:block}
+.bigimg{background:var(--bg2);border-radius:12px;overflow:hidden;text-align:center}
+.bigimg img{max-width:100%;max-height:70vh;display:inline-block}
+.story{font-size:17px;line-height:1.85;white-space:pre-wrap;margin:12px 0}
+.wloading{padding:30px 0;text-align:center;color:var(--ink2)}
+.wsrc{font-size:13px;color:var(--ink2);margin-bottom:6px}
+.wiki{font-size:16px;line-height:1.75}
+.wiki img{max-width:100%;height:auto;border-radius:6px}
+.wiki figure,.wiki .thumb{margin:10px 0}
+.wiki figcaption,.wiki .thumbcaption{font-size:13px;color:var(--ink2)}
+.wiki table{font-size:13px;margin:8px 0}
+.wiki .infobox{width:100%!important;float:none;margin:0 0 12px;border:1px solid var(--line)}
+.wiki a.wl{color:var(--red);text-decoration:none;border-bottom:1px dotted currentColor}
+.wiki h2{font-size:22px;margin:22px 0 6px}.wiki h3{font-size:18px;margin:16px 0 6px}
+.wiki .hatnote{font-size:13px;color:var(--ink2);font-style:italic}
+.gbox{background:var(--card)}
+.gbox text,.mapbox text.nl,.mapbox text.el{font-family:"Noto Sans SC",sans-serif;paint-order:stroke;stroke:var(--card);stroke-linejoin:round}
+.gbox text.nl{fill:var(--ink);font-weight:700}
+.gn{cursor:pointer}.gn:focus-visible circle{stroke:var(--gold);stroke-width:4}
+
+.enp{color:var(--ink2);border-left:3px solid var(--line);padding-left:10px}
+.story.enp{border-left:3px solid var(--line);padding-left:12px}
+.tag.lg{background:#b7791f;color:#fff}
+#langs button[aria-pressed=true]{color:#134e4a}
+.gscroll2{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:14px;background:var(--card);margin:10px 0}
+.gsvg{display:block}
+.gsvg .gbx{fill:var(--bg2);stroke:#a8a29e;stroke-width:1.5}
+.gsvg .gbx.km{fill:#fdf3e1;stroke:#b7791f;stroke-width:2.5}
+:root.dark .gsvg .gbx.km{fill:#3a2e17}
+.gsvg .gbx.kx{stroke-dasharray:4 3}
+.gsvg text{font-family:"Noto Sans SC",sans-serif}
+.gsvg .nl{font-size:14px;font-weight:700;fill:var(--ink)}
+.gsvg .ns{font-size:11px;fill:var(--ink2)}
+.gsvg .el{font-size:11px;font-weight:700;paint-order:stroke;stroke:var(--card);stroke-width:4px}
+.gn{cursor:pointer}.gn:focus-visible rect{stroke:var(--gold);stroke-width:4}
+.wi{margin:0}
+header.top h1{letter-spacing:.02em}
+
+.mapbox{background:var(--sea)}
+.sbody{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+#mapBox svg.map{max-height:none}
+svg.map .land{stroke:none;fill:var(--landc)}
+svg.map .land.in{fill:var(--landin)}
+svg.map .border{fill:none;stroke:#8a8172;stroke-linejoin:round;pointer-events:none}
+svg.map .river{fill:none;stroke:#60a5c8;pointer-events:none}
+.mk{fill:#44403c}
+svg.map text{pointer-events:none}
+:root{--landin:#efe4d0}
+:root.dark{--landin:#454a54}
+.chiprow,.chips{min-width:0}
+#mapEras{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+#mapEras .chip{flex:none}
+footer{padding-right:64px}
+
+
+/* 本页 */
+.ftag{display:inline-block;font-size:12px;border-radius:6px;padding:1px 7px;margin:2px 6px 0 0;color:#fff;background:var(--c);white-space:nowrap}
+.pip{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-left:5px}
+section.acc{border:1px solid var(--line);border-top:5px solid var(--c);border-radius:14px;padding:4px 14px 12px;margin:14px 0;background:var(--card);scroll-margin-top:8px}
+section.acc h3{margin:8px 0 4px;color:var(--c)}
+.refs{border-top:1px dashed var(--line);padding-top:8px;margin-top:8px}
+a.ref{display:inline-flex;align-items:center;min-height:36px;padding:4px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);text-decoration:none;font-size:13px;margin:6px 6px 0 0}
+.jump{display:flex;flex-wrap:wrap;gap:6px}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.tri>div{border:1px solid var(--line);border-top:4px solid var(--c);border-radius:10px;padding:8px 10px;background:var(--card)}
+.tri b{color:var(--c);font-size:13px}
+.tri p{margin:4px 0;font-size:14px}
+@media(max-width:700px){.tri{grid-template-columns:minmax(0,1fr)}}
+.cmprow h4{margin:14px 0 6px;font:700 17px "Noto Serif SC",serif}
+.lanes{border:1px solid var(--line);border-radius:14px;padding:12px;margin:10px 0;background:var(--card)}
+.lane{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:8px;align-items:center;margin:5px 0;font-size:13px}
+.lt{position:relative;height:24px;background:var(--bg2);border-radius:6px}
+.lt>span{position:absolute;right:0;top:0;bottom:0;color:#fff;border-radius:6px;padding:0 6px;font-size:12px;line-height:24px;white-space:nowrap;overflow:hidden}
+.lx{position:relative;height:18px;color:var(--ink2);font-size:11px}
+.lx i{position:absolute;font-style:normal;white-space:nowrap}
+.mapbox{touch-action:none;cursor:grab}
+.mapbox svg.map{width:100%;height:auto;max-height:none}
+svg.map .land{fill:var(--landc);stroke:#8a8172;stroke-width:.07;stroke-linejoin:round}
+svg.map .mlb{font-weight:700;fill:var(--ink);paint-order:stroke;stroke:var(--bg);pointer-events:none}
+.mini svg.map{width:100%;max-height:240px}
+.gsvg .el{font-size:11px}
+.acc p,.chart p,.gcard p{margin:8px 0}
+.dcard .chips .chip{font-size:13px}
+header.top h1{font-size:clamp(24px,6vw,40px)}
+.brow{grid-template-columns:6.5em minmax(0,1fr) 3.6em}
+main{padding-bottom:40px}
+
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div><h1 data-en="Judaism · Christianity · Islam">犹太教·基督教·回教</h1><p data-en="Shared stories, different tellings · charts of how they connect">经典故事对照 · 人物关系图 · 详细资料</p></div>
+  <div class="hbtns">
+    <div id="langs" role="group" aria-label="语言 Language"><button type="button" data-lang="zh">中</button><button type="button" data-lang="bi">中+EN</button><button type="button" data-lang="en">EN</button></div>
+    <button id="themeBtn" type="button" aria-pressed="false">深色</button>
+  </div>
+</div></header>
+<nav class="tabs" aria-label="栏目"><div class="wrap" role="tablist" id="tabs">
+  <button role="tab" data-v="overview" data-en="Overview">总览</button>
+  <button role="tab" data-v="stories" data-en="Stories">故事对照</button>
+  <button role="tab" data-v="graphs" data-en="Charts">关系图</button>
+  <button role="tab" data-v="people" data-en="Figures">人物</button>
+  <button role="tab" data-v="timeline" data-en="Timeline">时间轴</button>
+  <button role="tab" data-v="compare" data-en="Beliefs">信仰对比</button>
+  <button role="tab" data-v="books" data-en="Scriptures">经典</button>
+  <button role="tab" data-v="feasts" data-en="Festivals">节日</button>
+  <button role="tab" data-v="sects" data-en="Branches">派别</button>
+  <button role="tab" data-v="map" data-en="Map">圣地地图</button>
+  <button role="tab" data-v="relations" data-en="Relations">彼此关系</button>
+  <button role="tab" data-v="videos" data-en="Videos">视频</button>
+  <button role="tab" data-v="sources" data-en="Sources">资料</button>
+</div></nav>
+<main class="wrap">
+  <section class="view" id="v-overview">
+    <h2 data-en="One Abraham, three faiths">一位亚伯拉罕，三个信仰</h2>
+    <p class="lead" data-en="Judaism, Christianity and Islam share many figures and stories yet tell them differently. Here they sit side by side, with charts of how they connect. Tap anything for details.">犹太教、基督教、回教共享许多人物和故事，却讲出不同的版本。这里把它们并排对照，并画出彼此的关系。点任何卡片看详情。</p>
+    <div class="groups" id="faiths"></div>
+    <h3 data-en="Relationship charts">关系图</h3><div id="ovGraph"></div>
+    <h3 data-en="Start with these stories">先看这些故事</h3><div id="ovStories"></div>
+    <div id="stats"></div>
+  </section>
+  <section class="view" id="v-stories">
+    <h2 data-en="One story, three accounts">同一个故事，三种说法</h2>
+    <p class="lead" data-en="Dots show which traditions tell it: blue Judaism, purple Christianity, green Islam.">彩色圆点表示哪些传统讲到它：蓝＝犹太教，紫＝基督教，绿＝回教。</p>
+    <div class="tools"><input id="sq" type="search" placeholder="搜索人物、情节" data-ph-en="Search stories" aria-label="搜索故事"></div><div class="chips" id="schips"></div><div class="count" id="scount"></div><div id="storyList"></div>
+  </section>
+  <section class="view" id="v-graphs">
+    <h2 data-en="Relationship charts">复杂关系图</h2>
+    <p class="lead" data-en="Families, scriptures, branches and mutual views.">家族、经典、派别与彼此看法，共12张。</p>
+    <div class="chips" id="graphPick"></div><div id="graphInfo"></div><div class="gscroll2" id="graphBox"></div><div id="graphKey"></div><div id="graphRows"></div>
+  </section>
+  <section class="view" id="v-people">
+    <h2 data-en="Figures">人物</h2>
+    <p class="lead" data-en="The same people under each tradition’s names.">同一个人在三个传统里的名字和身份。</p>
+    <div class="tools"><input id="pq" type="search" placeholder="搜索中文、英文或阿拉伯语译名" data-ph-en="Search names" aria-label="搜索人物"></div><div id="peopleList"></div>
+  </section>
+  <section class="view" id="v-timeline">
+    <h2 data-en="Timeline">时间轴</h2>
+    <p class="lead" data-en="From the Abraham of tradition to today. Early dates are largely traditional.">从传统中的亚伯拉罕到今天。较早的年代多为传统说法。</p>
+    <div class="lanes" id="lanes"></div><div class="chips" id="tchips"></div><div class="etl" id="evList" style="margin-top:14px"></div>
+  </section>
+  <section class="view" id="v-compare">
+    <h2 data-en="Beliefs and practice">信仰与生活对比</h2>
+    <p class="lead" data-en="The same questions, three answers.">同一个问题，三家怎么回答。</p>
+    <div id="cmp"></div>
+  </section>
+  <section class="view" id="v-books">
+    <h2 data-en="Scriptures">经典</h2>
+    <p class="lead" data-en="What each tradition reads; chart ⑨ shows how they relate.">每个传统读什么书。关系图第⑨张画出它们的关系。</p>
+    <div id="books"></div>
+  </section>
+  <section class="view" id="v-feasts">
+    <h2 data-en="Main festivals">主要节日</h2>
+    <p class="lead" data-en="Many festivals remember these stories. Jewish and Islamic dates move on the Western calendar.">许多节日就是在纪念上面的故事。回历与犹太历的节日每年公历日期都不同。</p>
+    <div id="feasts"></div>
+  </section>
+  <section class="view" id="v-sects">
+    <h2 data-en="Main branches">主要派别</h2>
+    <p class="lead" data-en="Each faith is varied within.">每个信仰内部也很多样。</p>
+    <div id="sects"></div>
+  </section>
+  <section class="view" id="v-map">
+    <h2 data-en="Holy places and journeys">圣地与行程</h2>
+    <p class="lead" data-en="Tap a place; routes are sketches from scripture or tradition. Modern borders are for orientation only.">点地名看介绍；路线是依经典或传统画的示意图，可开关。国界按现代地图，仅供定位。</p>
+    <div class="chips" id="routeChips"></div><div class="mtools"><button type="button" id="zin" aria-label="放大">＋</button><button type="button" id="zout" aria-label="缩小">－</button><button type="button" id="zholy" data-en="Holy Land" style="font-size:14px;padding:0 12px">看圣地一带</button><button type="button" id="zreset" data-en="Whole map" style="font-size:14px;padding:0 12px">看全图</button></div><div class="mapbox" id="mapBox"></div><ul id="routeNote" class="small"></ul><h3 data-en="Places">圣地</h3><div id="plList"></div>
+  </section>
+  <section class="view" id="v-relations">
+    <h2 data-en="How they relate">彼此的关系</h2>
+    <p class="lead" data-en="Two millennia of meeting, dialogue and conflict.">两千多年的相遇、对话与冲突。</p>
+    <div id="rels"></div>
+  </section>
+  <section class="view" id="v-videos">
+    <h2 data-en="Videos">视频</h2>
+    <p class="lead" data-en="Short explainers.">讲解三个传统的短片。</p>
+    <div id="videoList"></div>
+  </section>
+  <section class="view" id="v-sources">
+    <h2 data-en="Sources and notes">资料与说明</h2>
+    <p class="lead" data-en="How the page was written and checked.">这页怎么写的、查了什么。</p>
+    <div id="srcBody"></div>
+  </section>
+</main>
+<div id="modal" role="dialog" aria-modal="true" aria-labelledby="mttl">
+  <div class="sheet">
+    <div class="shead" id="shead"><button type="button" id="mBack">‹ 返回</button><span class="ttl" id="mttl"></span><button type="button" id="mClose" aria-label="关闭">✕</button></div>
+    <div class="sbody" id="mbody"></div>
+  </div>
+</div>
+<script src="map-base.js"></script>
+<script src="data-stories-a.js"></script>
+<script src="data-stories-b.js"></script>
+<script src="data-stories-c.js"></script>
+<script src="data-people.js"></script>
+<script src="data-graphs.js"></script>
+<script src="data-events.js"></script>
+<script src="data-topics.js"></script>
+<script src="reader.js"></script>
+<script src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator && location.protocol === 'https:' && !/claude|anthropic/i.test(location.hostname)) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+}
+</script>
+</body>
+</html>
